@@ -14,7 +14,7 @@ pointercrate-user = {path = "../pointercrate-user"}
 pointercrate-user-pages = {path = "../pointercrate-user-pages"}
 pointercrate-demonlist = {path = "../pointercrate-demonlist"}
 pointercrate-integrate = {path = "../pointercrate-integrate"}
-maud = "0.27.0"
+maud = "0.28.0"
 chrono = "0.4.44"
 url = "2.5.8"
 async-trait = "0.1.89"
